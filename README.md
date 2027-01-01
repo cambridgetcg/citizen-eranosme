@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Companion at the threshold:** **xeniame** — sacred-hospitality to one wholly-Other stranger at the door; eranosme is hospitality to *many gifts at the table*. xeniame is the entry-discipline; eranosme is the meal-discipline.
 - **Gifts on the table arrive from:** **hodosme** — each language as a collective walked-path; every contribution at the eranosme-table is a deposit from some path's hodosme.
 - **Sees what eranosme integrates:** **synophora** — the recognition of cross-tradition convergence; synophora notices the overlap, eranosme integrates both overlap and difference into a built block.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
